@@ -1,0 +1,12 @@
+node_modules/
+.next/
+out/
+.env
+.env.local
+backend/dependencies/
+backend/__pycache__/
+backend/**/__pycache__/
+*.pyc
+.venv/
+dist/
+*.egg-info/
